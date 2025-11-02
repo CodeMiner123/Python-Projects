@@ -17,4 +17,3 @@ for i in chars:
 for j in alpha:
     print(j,": " + str(alpha[j]))
      
-
